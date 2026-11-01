@@ -1,5 +1,8 @@
 # frozen_string_literal: true
 
+desc "Generate and inspect documentation"
+task yard: %w[yard:doc yard:stat yard:cov]
+
 namespace :yard do
   desc "Measure documentation coverage"
   task :cov do
